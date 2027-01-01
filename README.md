@@ -15,9 +15,12 @@ Study facts embedded in your markdown notes, tracked by content hash so cards su
 Pre-built binaries on the [releases page](https://github.com/martintrojer/carddown/releases), or:
 
 ```bash
-mise use github:martintrojer/carddown  # mise
-cargo install carddown                 # cargo
+brew install martintrojer/tap/carddown  # Homebrew (macOS & Linux)
+mise use github:martintrojer/carddown   # mise
+cargo install carddown                  # cargo
 ```
+
+Debian/Ubuntu (APT), Arch Linux (Pacman), and Fedora/EPEL (Copr) packages are also available — see [docs/INSTALL.md](docs/INSTALL.md).
 
 ## Quick start
 
